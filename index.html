@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Bennett-Crump</title>
+<meta name="claude:search" content="A professional personal website for a Berkeley technician in theatre lighting, sound and stage management and in video editing for a civil liberties YouTube channel. It has a clean white layout with a serif name, a production credits list, a bar chart of the channel's most-viewed recent videos across platforms, view totals across platforms, a tools and tech support list and an email contact. Also called a portfolio, online resume, crew CV or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--panel:light-dark(#f5f3f0,#1b1e22);--ink:light-dark(#16181b,#eceae6);--soft:light-dark(#5a5f66,#a4a9b0);--line:light-dark(#e2dfda,#2c3035);--acc:light-dark(#7a1a2c,#e48a99);--track:light-dark(#ebe8e3,#262a2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;padding:6px max(5vw,16px)}
+nav b{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600}
+nav ul{display:flex;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--soft);text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{color:var(--ink)}
+header .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(32px,6vw,72px);align-items:start}
+h1{font-size:clamp(40px,6vw,60px);line-height:1.05}
+.title{font-size:clamp(18px,2vw,21px);margin:16px 0 4px;font-weight:500}
+.loc{color:var(--soft);margin:0 0 24px}
+.sum{font-size:17px;max-width:36em;margin:0 0 14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--acc);color:light-dark(#fff,#16181b)}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+aside{background:var(--panel);border-radius:10px;padding:28px}
+.lab{font-size:14px;font-weight:600;color:var(--soft);margin:0 0 14px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:11px 0;border-top:1px solid var(--line)}
+aside li:first-child{border-top:0;padding-top:0}
+aside li b{display:block;font-weight:600}
+aside li span{color:var(--soft);font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.figs strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:32px;font-weight:600;color:var(--acc);line-height:1.1}
+.figs span{font-size:13px;color:var(--soft);display:block;line-height:1.4}
+section{border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(20px,5vw,64px)}
+h2{font-size:clamp(28px,3.4vw,36px)}
+.intro{color:var(--soft);margin:12px 0 0;font-size:15px}
+.venue{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.venue:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.venue h3{font-size:20px;font-weight:600}
+.venue .at{color:var(--soft);margin:2px 0 6px;font-size:15px}
+.venue h4{font-size:14px;font-weight:600;color:var(--acc);margin:18px 0 4px}
+.cr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,10em);gap:4px 20px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cr:last-child{border-bottom:0}
+.cr i{font-style:italic;font-family:"Source Serif 4",Georgia,serif;font-size:17px}
+.cr div span{display:block;color:var(--soft);font-size:15px}
+.cr time{color:var(--soft);font-size:14px;text-align:right}
+.up{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;background:var(--panel);color:var(--acc);margin-left:6px;vertical-align:2px}
+.stage{background:var(--panel);border-radius:10px;padding:20px 24px;margin-top:28px}
+.stage p{margin:0}
+.chan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;margin:24px 0 32px}
+.chan div{border-top:2px solid var(--acc);padding-top:10px}
+.chan strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,3vw,34px);font-weight:600;line-height:1.1}
+.chan span{font-size:14px;color:var(--soft)}
+.vid{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.vid:hover h3{color:var(--acc)}
+.vid .row{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.vid h3{font-size:16px;font-weight:500;line-height:1.4}
+.vid b{font-family:"Source Serif 4",Georgia,serif;font-size:20px;font-weight:600;white-space:nowrap}
+.vid .t{height:8px;background:var(--track);border-radius:4px;margin:8px 0 6px}
+.vid .f{height:100%;background:var(--acc);border-radius:4px}
+.vid small{color:var(--soft);font-size:13px}
+.note{color:var(--soft);font-size:13px;margin:12px 0 0}
+.also{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.also h3{font-size:18px;font-weight:600}
+.also p{margin:4px 0 0;color:var(--soft)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.tool{border:1px solid var(--line);border-radius:10px;padding:20px}
+.tool h3{font-size:14px;font-weight:600;color:var(--soft);margin-bottom:10px}
+.tool ul{list-style:none;margin:0;padding:0}
+.tool li{font-weight:500;padding:3px 0}
+.skills{margin-top:20px;color:var(--soft)}
+.skills b{color:var(--ink);font-weight:600}
+.mail{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(22px,3vw,30px);font-weight:600;overflow-wrap:anywhere}
+#contact p{margin:0 0 16px;max-width:34em}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding-block:24px!important}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){header .wrap,.sec{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cr{grid-template-columns:minmax(0,1fr)}.cr time{text-align:left}.figs,.chan{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Nathan Bennett-Crump</b><ul><li><a href="#theatre">Theatre</a></li><li><a href="#video">Video</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="band">
+ <div class="wrap">
+  <div>
+   <h1>Nathan Bennett-Crump</h1>
+   <p class="title">Technical production for stage and screen</p>
+   <p class="loc">Berkeley, California</p>
+   <p class="sum">I run lights, sound and shows. I've worked as a spotlight and light board operator and assistant stage manager at Berkeley Playhouse, and I'm the technical director and sound designer for Black Pine Circle School's Drama Night.</p>
+   <p class="sum">On screen, I'm the Senior Technical Lead and Video Editing Lead for Civil Liberties in 60 Seconds, where I edit the shorts, make thumbnails, handle uploads across platforms and provide day-to-day tech support for the channel.</p>
+   <div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn s" href="https://www.linkedin.com/in/nathan-bennett-crump-0563163a0/">LinkedIn</a></div>
+  </div>
+  <aside>
+   <p class="lab">Current positions</p>
+   <ul>
+    <li><b>Civil Liberties in 60 Seconds</b><span>Senior Technical Lead / Video Editing Lead</span></li>
+    <li><b>Berkeley Playhouse</b><span>Assistant Stage Manager, Light Board and Spotlight Operator</span></li>
+    <li><b>Black Pine Circle School</b><span>Technical Director, Sound Designer, Resident Lighting Designer</span></li>
+    <li><b>Engwerda Studios</b><span>Marketing Director, Associate Producer</span></li>
+   </ul>
+   <div class="figs">
+    <div><strong>8</strong><span>Berkeley Playhouse productions</span></div>
+    <div><strong>52</strong><span>shorts released in the last 6 months</span></div>
+    <div><strong>2023</strong><span>designing lights since</span></div>
+   </div>
+  </aside>
+ </div>
+</header>
+
+<section id="theatre" class="band">
+ <div class="wrap sec">
+  <div><h2>Theatre</h2><p class="intro">Lighting, sound, spotlight and stage management credits.</p></div>
+  <div id="venues"></div>
+ </div>
+</section>
+
+<section id="video" class="band">
+ <div class="wrap sec">
+  <div><h2>Video</h2><p class="intro">Editing, thumbnails, uploads and tech support for Civil Liberties in 60 Seconds.</p></div>
+  <div>
+   <p class="sum">Civil Liberties in 60 Seconds is a short-video series on YouTube (<a href="https://www.youtube.com/@ProfCrump">@ProfCrump</a>), TikTok (<a href="https://www.tiktok.com/@profcatherinecrump">@profcatherinecrump</a>), Instagram (<a href="https://www.instagram.com/profcrump/">@profcrump</a>) and <a href="https://www.facebook.com/profile.php?id=61590456716281">Facebook</a> in which constitutional lawyer and UC Berkeley Law professor Catherine Crump explains free speech, privacy and policing in under a minute. New shorts come out every Wednesday and Friday. I've been Senior Technical Lead and Video Editing Lead since October 2025.</p>
+   <div class="chan">
+    <div><strong>About 1.7M</strong><span>views across four platforms</span></div>
+    <div><strong>About 922K</strong><span>Instagram views, 77 reels</span></div>
+    <div><strong>About 482K</strong><span>Facebook views, 59 reels</span></div>
+    <div><strong>About 182K</strong><span>TikTok views, 77 videos</span></div>
+    <div><strong>100,691</strong><span>YouTube views, 86 shorts</span></div>
+   </div>
+   <p class="note" style="margin:-20px 0 28px">View counts as shown publicly on each platform on December 12, 2026. Instagram, Facebook and TikTok round their largest counts.</p>
+   <p class="lab">Most-viewed videos of the last six months, all platforms combined</p>
+   <div id="vids"></div>
+   <p class="note">Combined views on Instagram, Facebook, TikTok and YouTube as of December 12, 2026, for videos released since June 12, 2026. Each video is matched across platforms by title and release date. Newer videos have had less time to collect views.</p>
+   <div class="also">
+    <h3>Engwerda Studios</h3>
+    <p>Marketing Director and Associate Producer, contract, since April 2025.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="tools" class="band">
+ <div class="wrap sec">
+  <div><h2>Tools</h2></div>
+  <div>
+   <div class="tools">
+    <div class="tool"><h3>Editing and motion graphics</h3><ul><li>Adobe Premiere Pro</li><li>DaVinci Resolve</li><li>Adobe After Effects</li></ul></div>
+    <div class="tool"><h3>Show control and sound</h3><ul><li>QLab</li><li>Light boards and sound consoles</li></ul></div>
+    <div class="tool"><h3>Recording and streaming</h3><ul><li>OBS Studio</li></ul></div>
+    <div class="tool"><h3>Tech support</h3><ul><li>Computer and software setup</li><li>Troubleshooting</li><li>Publishing to YouTube, TikTok, Instagram and Facebook</li></ul></div>
+   </div>
+   <p class="skills"><b>Also:</b> lighting design, sound design, spotlight operation, stage management, practical effects rigging, clear communication and working in a team.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="band">
+ <div class="wrap sec">
+  <div><h2>Contact</h2></div>
+  <div>
+   <p>Available for lighting, sound, stage management, video editing and tech support work in Berkeley and the East Bay.</p>
+   <p><a class="mail" href="mailto:nathan@catherine-crump.com">nathan@catherine-crump.com</a></p>
+   <div class="btns"><a class="btn s" href="https://www.linkedin.com/in/nathan-bennett-crump-0563163a0/">LinkedIn</a></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap"><span>© 2026 Nathan Bennett-Crump</span><span>Berkeley, California</span></div></footer>
+
+<script>
+{
+ const U = '<span class="up">Upcoming</span>';
+ const venues = [
+  {n:"Berkeley Playhouse", u:"https://berkeleyplayhouse.org/", at:"Julia Morgan Theater, Berkeley", groups:[
+   {g:"MainStage", c:[
+    ["Head Over Heels","Alternate Spotlight Operator (1 show)","Spring 2024",0,"https://tickets.berkeleyplayhouse.org/Online/article/headoverheels2324"]]},
+   {g:"YouthStage", c:[
+    ["High School Musical","Assistant Stage Manager","Spring 2027",1,"https://berkeleyplayhouse.org/event/kidstages-high-school-musical/"],
+    ["Frozen","Assistant Stage Manager","Fall/Winter 2026",1,"https://berkeleyplayhouse.org/event/kidstages-frozen/"],
+    ["Carrie","Assistant Stage Manager and Practical Effects Rigger","Spring 2026",0,"https://berkeleyplayhouse.org/event/teenstages-carrie/"],
+    ["Guys and Dolls","Light Board Operator (6 shows); Spotlight Operator and Assistant Stage Manager (6 shows)","Fall/Winter 2025",0,"https://berkeleyplayhouse.org/event/teenstages-guys-dolls/"],
+    ["Once Upon a Mattress","Spotlight Operator (4 shows)","Summer 2025",0,"https://tickets.berkeleyplayhouse.org/Online/default.asp?BOparam::WScontent::loadArticle::permalink=youthstage-onceuponamattress-2025&BOparam::WScontent::loadArticle::context_id="],
+    ["Freaky Friday","Spotlight Operator (4 shows)","Summer 2024",0,"https://tickets.berkeleyplayhouse.org/Online/default.asp?BOparam::WScontent::loadArticle::permalink=youthstage-freakyfriday-2024&BOparam::WScontent::loadArticle::context_id="],
+    ["Starmites","Alternate Spotlight Operator (2 shows)","Spring 2024",0,"https://tickets.berkeleyplayhouse.org/Online/default.asp?BOparam::WScontent::loadArticle::permalink=kidstage-starmites&BOparam::WScontent::loadArticle::context_id="]]}]},
+  {n:"Black Pine Circle School", u:"https://blackpinecircle.org/", at:"Berkeley", groups:[
+   {g:"Drama Night", c:[
+    ["Drama Night 2027","Technical Director, Sound Designer, 1st A1 and A2; Lighting Designer and 1st Light Board Operator depending on venue","Spring 2027",1],
+    ["Drama Night 2026","Technical Director, Sound Designer, 1st Console Operator","Spring 2026"],
+    ["Drama Night 2025","Technical Director, Sound Designer, 2nd Console Operator","Spring 2025"],
+    ["Drama Night 2024","Sound Assistant, 2nd Console Operator","Spring 2024"]]},
+   {g:"Drama Club", c:[["Drama Club","Resident Lighting Designer and Operator","Since Fall 2023"]]},
+   {g:"Other events", c:[
+    ["Winter Concert Series","Technical Director, Sound Designer, Lighting Designer, A1, Light Board Operator","Winter 2024 and 2026"],
+    ["8th Grade Performances","Technical Director, Sound Designer, Lighting Designer, A1, Light Board Operator","Since Fall 2026"]]}]},
+  {n:"Madame Calista Halloween Magic Show", at:"Annual", groups:[
+   {g:"", c:[["Madame Calista Halloween Magic Show","Lighting and Sound Designer, Technical Director, Technical Operator","Halloween 2023–2026"]]}]}
+ ];
+ const lk = (t, u) => u ? `<a href="${u}">${t}</a>` : t;
+ document.getElementById("venues").innerHTML = venues.map(v => `<div class="venue"><h3>${lk(v.n, v.u)}</h3><p class="at">${v.at}</p>${v.groups.map(g => `${g.g ? `<h4>${g.g}</h4>` : ""}${g.c.map(([s,r,d,up,u]) => `<div class="cr"><div><i>${lk(s, u)}</i>${up ? U : ""}<span>${r}</span></div><time>${d}</time></div>`).join("")}`).join("")}</div>`).join("") +
+  `<div class="stage"><p class="lab">Also on stage</p><p>Kurt in <i>The Sound of Music</i> (Berkeley Playhouse MainStage) and a Young Illyrian in ACT's <i>Twelfth Night</i>.</p></div>`;
+
+ const vids = [
+  ["9eJIi4ciXQE","A Florida county went to remove 52 license plate cameras. It found 66.","Oct 2, 2026",{Instagram:394000,Facebook:163000,TikTok:89700,YouTube:1579}],
+  ["PPJWgQMHY4k","Maced by ICE while filming: can she sue and win?","Aug 21, 2026",{Instagram:115000,Facebook:112000,TikTok:1029,YouTube:2786}],
+  ["BFyp6J9hh4c","Can you map the police’s cameras?","Oct 21, 2026",{Instagram:114000,Facebook:75000,TikTok:12800,YouTube:1408}],
+  ["sQmSSzIxlcI","Can the FCC cancel ABC?","Jul 31, 2026",{Instagram:48500,Facebook:46000,TikTok:664,YouTube:1494}],
+  ["ILR1gk13XLo","You have a right to film. How far can police push you back?","Sep 30, 2026",{Instagram:23400,Facebook:14000,TikTok:15800,YouTube:2508}],
+  ["t7xfiX_e_vs","Judges have ruled against Trump on free speech 75 times","Aug 5, 2026",{Instagram:28200,Facebook:25000,TikTok:766,YouTube:1674}]
+ ];
+ const f = n => n >= 10000 ? (n/1000).toFixed(n >= 100000 ? 0 : 1).replace(/\.0$/,"") + "K" : n.toLocaleString("en-US");
+ const tot = v => Object.values(v[3]).reduce((a,b)=>a+b,0);
+ const max = tot(vids[0]);
+ document.getElementById("vids").innerHTML = vids.map(v => { const n = tot(v); return `<a class="vid" href="https://www.youtube.com/shorts/${v[0]}"><div class="row"><h3>${v[1]}</h3><b>${(n/1000).toFixed(0)}K</b></div><div class="t"><div class="f" style="width:${(n/max*100).toFixed(1)}%"></div></div><small>${v[2]} · ${Object.entries(v[3]).map(([k,x]) => `${k} ${f(x)}`).join(" · ")}</small></a>`; }).join("");
+}
+</script>
+</body>
+</html>
